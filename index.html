@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grid Layout</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+        background: white;
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 200px);
+        grid-auto-rows: 140px;
+        gap: 10px;
+    }
+
+    .box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 35px;
+        color: white;
+        font-weight: bold;
+        border-radius: 4px;
+    }
+
+    /* Colors based on the image */
+    .b2 { background-color: #f44308; } /* Orange */
+    .b3 { background-color: #3f51b5; } /* Blue */
+    .b4 { background-color: #f4d30a; color: white; } /* Yellow */
+    .b5 { background-color: #8e24aa; } /* Purple */
+    .b6 { background-color: #4caf50; } /* Green */
+    .b1 { background-color: #00bdf2; } /* Cyan */
+    .b7 { background-color: #ff8a65; } /* Peach */
+    .b8 { background-color: #26a69a; } /* Teal */
+    .b9 { background-color: #690000; } /* Dark Red */
+</style>
+
+</head>
+<body>
+
+<div class="grid-container">
+    <div class="box b2">2.</div>
+    <div class="box b3">3.</div>
+    <div class="box b4">4.</div>
+
+    <div class="box b5">5.</div>
+    <div class="box b6">6.</div>
+    <div class="box b1">1.</div>
+
+    <div class="box b7">7.</div>
+    <div class="box b8">8.</div>
+    <div class="box b9">9.</div>
+</div>
+
+</body>
+</html>
